@@ -1,0 +1,74 @@
+# Final Project: Sequence Alignment Tool
+
+## Overview
+The Sequence Alignment Tool is a comprehensive application designed to perform both global and local sequence alignment for biological sequences. This project addresses the need for efficient and accurate alignment algorithms, providing researchers and bioinformaticians with a user-friendly interface to analyze and visualize sequence similarities.
+
+## Features
+- **Global and Local Sequence Alignment Algorithms**: Implements both global and local alignment methods to cater to different alignment needs.
+- **User-Friendly GUI**: Built using Tkinter, the graphical user interface allows for easy interaction and visualization of results.
+- **Customizable Scoring Parameters**: Users can define match, mismatch, and gap scores to tailor the alignment process to their specific requirements.
+
+## Technologies Used
+- **Python**: The primary programming language used for development.
+- **Tkinter**: A standard GUI toolkit for Python, used to create the user interface.
+- **Algorithms**: Implementations of global and local alignment algorithms for sequence comparison.
+
+## Installation
+To set up the project locally, follow these steps:
+
+1. **Clone the Repository**:
+   ```
+   git clone https://github.com/yourusername/sequence-alignment-tool.git
+   cd sequence-alignment-tool
+   ```
+
+2. **Install Dependencies**:
+   Ensure you have Python installed. You can install any required libraries using pip:
+   ```
+   pip install -r requirements.txt
+   ```
+
+3. **Run the Application**:
+   Execute the main application file:
+   ```
+   python tkinter_ui.py
+   ```
+
+## Usage
+To use the Sequence Alignment Tool:
+
+1. Launch the application.
+2. Select the alignment method (Global or Local).
+3. Input the sequences you wish to align.
+4. Specify the scoring parameters (match, mismatch, gap).
+5. Click on the "Align" button to view the results.
+
+### Example
+- **Input Sequences**:
+  - Sequence 1: `GATTGA`
+  - Sequence 2: `AATG`
+- **Expected Output**:
+  - Aligned Sequences:
+    ```
+    GATTGA
+    AAT-G
+    ```
+
+## Contributing
+Contributions are welcome! If you would like to contribute to the project, please follow these guidelines:
+
+1. Fork the repository.
+2. Create a new branch for your feature or bug fix.
+3. Commit your changes and push to your branch.
+4. Submit a pull request detailing your changes.
+
+## License
+This project is licensed under the MIT License. See the LICENSE file for more details.
+
+## Contact
+For inquiries or feedback, feel free to reach out:
+
+- **LinkedIn**: [Your LinkedIn Profile](https://www.linkedin.com/in/yourprofile)
+- **GitHub**: [Your GitHub Profile](https://github.com/yourusername)
+
+Thank you for checking out the Sequence Alignment Tool!
